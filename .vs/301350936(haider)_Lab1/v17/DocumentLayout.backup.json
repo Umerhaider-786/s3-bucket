@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|c:\\users\\fahad.murtaza\\source\\repos\\301350936(haider)_lab1\\301350936(haider)_lab1\\bucketwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|solutionrelative:301350936(haider)_lab1\\bucketwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|c:\\users\\fahad.murtaza\\source\\repos\\301350936(haider)_lab1\\301350936(haider)_lab1\\bucketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|solutionrelative:301350936(haider)_lab1\\bucketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|c:\\users\\fahad.murtaza\\source\\repos\\301350936(haider)_lab1\\301350936(haider)_lab1\\objectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5516DEA0-4D84-4F55-AF2E-B8DDA29645BC}|301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj|solutionrelative:301350936(haider)_lab1\\objectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BucketWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\BucketWindow.xaml.cs",
+              "RelativeDocumentMoniker": "301350936(haider)_Lab1\\BucketWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\BucketWindow.xaml.cs",
+              "RelativeToolTip": "301350936(haider)_Lab1\\BucketWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:09:41.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObjectWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\ObjectWindow.xaml",
+              "RelativeDocumentMoniker": "301350936(haider)_Lab1\\ObjectWindow.xaml",
+              "ToolTip": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\ObjectWindow.xaml",
+              "RelativeToolTip": "301350936(haider)_Lab1\\ObjectWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-18T12:32:21.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BucketWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\BucketWindow.xaml",
+              "RelativeDocumentMoniker": "301350936(haider)_Lab1\\BucketWindow.xaml",
+              "ToolTip": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\BucketWindow.xaml",
+              "RelativeToolTip": "301350936(haider)_Lab1\\BucketWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-18T11:25:21.209Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

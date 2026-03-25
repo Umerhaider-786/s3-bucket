@@ -1,0 +1,68 @@
+﻿<Window x:Class="_301350936_haider__Lab1.ObjectWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_301350936_haider__Lab1"
+        mc:Ignorable="d"
+        Title="Object Level Operations" Height="360" Width="820" WindowStartupLocation="CenterOwner">
+
+    <DockPanel Margin="8">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <!-- Row 0: ComboBox -->
+                <RowDefinition Height="*" />
+                <!-- Row 1: DataGrid + Buttons -->
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="15*"/>
+                <!-- Left: DataGrid -->
+                <ColumnDefinition Width="Auto" />
+                <!-- Right: Buttons -->
+            </Grid.ColumnDefinitions>
+
+            <!-- ComboBox on top spanning across both columns -->
+            <Label Content="Bucket" Grid.Row="0" Grid.Column="1" Margin="36,0,0,0"  />
+            <ComboBox Grid.Row="0" Grid.Column="1"
+                  Name="CbBuckets"
+                  Width="290"
+                  Height="28"
+                  DisplayMemberPath="Name"
+                  Margin="98,0,122,8" SelectionChanged="CbBuckets_SelectionChanged" />
+
+            <Label Content="Object" Grid.Row="1" Grid.Column="1"  Margin="36,0,0,0"  />
+            <TextBox Name="txtObject"  Grid.Row="1" Grid.Column="1" Width="290" Height="28" Margin="98,0,122,234"/>
+
+
+            <!-- DataGrid on left -->
+            <DataGrid Grid.Row="1" Grid.Column="0"
+                  Name="DgObjects"
+                  AutoGenerateColumns="False"
+                  SelectionMode="Extended"
+                  IsReadOnly="True"
+                  Margin="0,43,8,0" Grid.ColumnSpan="2">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Key" Binding="{Binding Key}" Width="*"/>
+                    <DataGridTextColumn Header="Size (bytes)" Binding="{Binding Size}" Width="140"/>
+                    <DataGridTextColumn Header="LastModified (UTC)" Binding="{Binding LastModified, StringFormat={}{0:yyyy-MM-dd HH:mm:ss}}" Width="200"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <!-- Buttons stacked vertically on right -->
+            <StackPanel Grid.Row="1" Grid.Column="2"
+                    Orientation="Vertical"
+                    VerticalAlignment="Top"
+                    HorizontalAlignment="Center">
+                <Button Name="BtnLoadObjects" Width="120" Height="35" Margin="0,0,0,20" Background="DodgerBlue" Foreground="Yellow" FontWeight="Bold" FontSize="14" Click="BtnLoadObjects_Click">Browse</Button>
+                <Button Name="BtnUpload" Width="120" Height="35" Margin="0,0,0,20" Background="DodgerBlue" Foreground="Yellow" FontWeight="Bold" FontSize="14" Click="BtnUpload_Click">Upload</Button>
+                <Button Name="BtnDownload" Width="120" Height="35" Margin="0,0,0,20" Background="DodgerBlue" Foreground="Yellow" FontWeight="Bold" FontSize="14" Click="BtnDownload_Click">Download</Button>
+                <Button Name="BtnDelete" Width="120" Height="35" Margin="0,0,0,20" Background="DodgerBlue" Foreground="Yellow" FontWeight="Bold" FontSize="14" Click="BtnDelete_Click">Delete</Button>
+                <Button Name="BtnBack" Width="120" Height="35" Background="DodgerBlue" Foreground="Yellow" FontWeight="Bold" FontSize="14" Click="BtnBack_Click">Back</Button>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+
+</Window>

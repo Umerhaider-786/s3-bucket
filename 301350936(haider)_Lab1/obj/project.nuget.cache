@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bQcF7eS0AUw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fahad.murtaza\\source\\repos\\301350936(haider)_Lab1\\301350936(haider)_Lab1\\301350936(haider)_Lab1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fahad.murtaza\\.nuget\\packages\\awssdk.core\\4.0.0.28\\awssdk.core.4.0.0.28.nupkg.sha512",
+    "C:\\Users\\fahad.murtaza\\.nuget\\packages\\awssdk.s3\\4.0.7.2\\awssdk.s3.4.0.7.2.nupkg.sha512"
+  ],
+  "logs": []
+}
